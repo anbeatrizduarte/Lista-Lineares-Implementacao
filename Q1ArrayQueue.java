@@ -9,7 +9,7 @@ public class Q1ArrayQueue<T> {
         n = 0;
     }
 
-    public boolean adicionar(T x) {
+    public boolean enqueue(T x) {
         if (n == a.length) {
             redimensionar();
         }
@@ -20,7 +20,7 @@ public class Q1ArrayQueue<T> {
 
     }
 
-    public T remover() {
+    public T dequeue() {
         if (n == 0) {
             return null;
         }
@@ -46,5 +46,9 @@ public class Q1ArrayQueue<T> {
 
     public int tamanho() {
         return n;
+    }
+
+    public boolean estaVazia() {
+        return n == 0;
     }
 }

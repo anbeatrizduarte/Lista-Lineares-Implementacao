@@ -50,4 +50,9 @@ public class Q1ArrayStack<T> {
     public int tamanho() {
         return n;
     }
+
+    public boolean estaVazia() {
+        return n == 0;
+    }
+
 }
