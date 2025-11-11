@@ -40,6 +40,17 @@ public class Q1ArrayDeque<T> {
         return x;
     }
 
+    public T removerFim() {
+        if (n == 0)
+            return null;
+
+        int fim = (j + n - 1 + a.length) % a.length;
+        T x = a[fim];
+        a[fim] = null;
+        n--;
+        return x;
+    }
+
     private void redimensionar() {
         int newSize = Math.max(1, 2 * n);
         T[] b = (T[]) new Object[newSize];
@@ -69,7 +80,7 @@ public class Q1ArrayDeque<T> {
     }
 
     // Verifica se está vazia
-    public boolean estaVazia() {
+    public boolean estaVazio() {
         return n == 0;
     }
 }
